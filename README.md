@@ -2,7 +2,7 @@
 
 <img src="doc/IBOL_LOGO_TRANSPARENT.png" style="width: 200px; display: inline-block; margin-right: 20px;" alt="IBOL Europe Logo"> <img src="doc/Logo BGE.png" style="width: 200px; display: inline-block;" alt="BGE Logo">
 
-This repository contains species data files and an advanced data cleaning pipeline for processing taxonomic information and synonyms.
+This repository contains species data files and an advanced data cleaning pipeline for processing taxonomic information and synonyms based on manually curated checklists for animals.
 
 ## Overview
 
